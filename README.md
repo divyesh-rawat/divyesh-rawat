@@ -17,7 +17,7 @@ Name: Divyesh Ravat
 
 🎓 MCA (Artificial Intelligence)
 
-💻 Python | MERN Stack | Machine Learning
+💻 Full stack | Softwware developer | AI engineer
 
 🌱 Currently Learning:
    • Deep Learning
@@ -27,8 +27,8 @@ Name: Divyesh Ravat
 
 🎯 Looking For:
    • Software Developer Internship
-   • Python Developer Role
-   • AI/ML Internship
+   • Full stack Developer Role
+   • AI Internship
 
 ⚡ Fun Fact:
 I love building AI-powered applications and solving DSA problems.
